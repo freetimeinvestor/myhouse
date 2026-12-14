@@ -8,15 +8,15 @@
 
   <!-- 기본 SEO & AI 검색 메타 태그 -->
   <title>자유시간 투자자 (김지석) | 모든 군인의 내 집 마련</title>
-  <meta name="description" content="모든 군인의 내 집 마련을 돕는 부동산 크리에이터이자 저자 김지석(자유시간 투자자)의 공식 홈페이지입니다. 군인 내 집 마련 실전 가이드, LTV·DSR 계산기, 대출/청약 전략, 저서 4권 및 강의를 확인하세요.">
-  <meta name="keywords" content="자유시간 투자자, freetime_investor, 김지석, 현역 육군 대위, 군인 내 집 마련, 직업군인 부동산, 군인 재테크, LTV DSR 계산기, 8년차 김대위는 어떻게 집 3채를 샀을까, 군인의 첫 내 집 어디에 살까, 군인을 위한 일과 후 수업, 현역 군인들이 직접 들려주는 재테크 이야기">
+  <meta name="description" content="모든 군인의 내 집 마련을 돕는 부동산 크리에이터이자 저자 김지석(자유시간 투자자)의 공식 홈페이지입니다. 스터디 후 내 집 마련에 성공한 17명 성과, 군인 내 집 마련 실전 가이드, LTV·DSR 계산기, 저서 4권 및 강의를 확인하세요.">
+  <meta name="keywords" content="자유시간 투자자, freetime_investor, 김지석, 현역 육군 대위, 군인 내 집 마련, 직업군인 부동산, 군인 재테크, 내 집 마련 17명 성과, LTV DSR 계산기, 8년차 김대위는 어떻게 집 3채를 샀을까, 군인의 첫 내 집 어디에 살까, 군인을 위한 일과 후 수업, 현역 군인들이 직접 들려주는 재테크 이야기">
   <meta name="author" content="김지석 (자유시간 투자자)">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
   <!-- Open Graph (SNS 및 AI 링크 미리보기) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="자유시간 투자자 (김지석) | 모든 군인의 내 집 마련">
-  <meta property="og:description" content="관사 생활과 잦은 이사 속에서도 흔들리지 않는 군인 맞춤형 내 집 마련 실전 로드맵. 저서 4권, LTV·DSR 계산기, 블로그, 유튜브, 인스타그램, 클래스101 강의 아카이브.">
+  <meta property="og:description" content="관사 생활과 잦은 이사 속에서도 흔들리지 않는 군인 맞춤형 내 집 마련 실전 로드맵. 스터디 17명 내 집 마련 성과, 저서 4권, LTV·DSR 계산기, 블로그, 유튜브, 인스타그램, 노션 프로필 아카이브.">
   <meta property="og:site_name" content="자유시간 투자자 공식 홈페이지">
   <meta property="og:locale" content="ko_KR">
 
@@ -41,6 +41,7 @@
           "군인 재테크 및 자산 형성"
         ],
         "sameAs": [
+          "https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb",
           "https://blog.naver.com/freetimeinvestor",
           "https://www.youtube.com/channel/UCZsbu7pT5halwCpqhXPG2gg",
           "https://www.youtube.com/@freetime_investor/courses",
@@ -159,7 +160,7 @@
       color: var(--primary);
     }
     .brand-logo span { color: var(--accent); font-weight: 600; font-size: 0.9rem; margin-left: 6px; }
-    nav ul { display: flex; list-style: none; gap: 24px; font-weight: 600; font-size: 0.95rem; }
+    nav ul { display: flex; list-style: none; gap: 20px; font-weight: 600; font-size: 0.92rem; }
     nav a:hover { color: var(--accent); }
 
     .hero {
@@ -252,6 +253,48 @@
       font-weight: bold;
       position: absolute;
       left: 0;
+    }
+
+    /* Results Showcase */
+    .results-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .results-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .results-stat {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .results-stat span {
+      color: var(--accent);
+      font-size: 1.3rem;
+      margin-right: 4px;
+    }
+    .results-img-wrap {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .results-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
     }
 
     /* Books Grid + Cover Image */
@@ -374,6 +417,7 @@
       <nav>
         <ul>
           <li><a href="#about">소개</a></li>
+          <li><a href="#results">내 집 마련 성과</a></li>
           <li><a href="#books">저서 4권</a></li>
           <li><a href="#channels">채널·계산기·강의</a></li>
           <li><a href="#faq">핵심 Q&A</a></li>
@@ -387,20 +431,16 @@
       <div class="hero-badge">작가 · 부동산 크리에이터 · 현역 육군 대위</div>
       <h1>“모든 군인의 내 집 마련”</h1>
       <p>
-        저는 모든 군인이 ‘내 집 마련’을 해야 한다고 믿습니다.
-        그것은 단순히 자산을 늘리기 위한 선택이 아니라,
-        군인 개개인의 삶의 안정이 곧 군 전체의 성장과 전투력의 기반이 된다고 생각하기 때문입니다.
-        제가 집 3채를 마련하며 느낀 것은 명확했습니다.
-        현역 군인이 재테크를 공부하고 다양한 정보에 접근하는 것은
-        시공간적으로 결코 쉬운 일이 아니라는 점입니다.
-        그래서 저는 제 경험과 배움을 숨기지 않습니다.
-        군인들이 겪는 현실적인 제약과 환경에 맞춘 가장 실질적인 부동산·재테크 가이드를 제공합니다.
+        관사 생활과 잦은 근무지 이동이라는 특수한 환경 속에서도 흔들리지 않는 주거 안정과 자산 형성을 돕습니다. 
+        현역 군인의 시각에서 검증한 실전 내 집 마련 로드맵을 전합니다.
       </p>
       <div class="hero-cta">
-        <a href="#books" class="btn btn-primary">저서 4권 살펴보기</a>
+        <a href="#results" class="btn btn-primary">내 집 마련 17명 성과</a>
+        <a href="#books" class="btn btn-outline">저서 4권</a>
         <a href="https://freetimeinvestor.github.io/ltv-dsr/" target="_blank" rel="noopener" class="btn btn-outline">LTV·DSR 계산기</a>
+        <a href="https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb" target="_blank" rel="noopener" class="btn btn-outline">노션 프로필</a>
         <a href="https://blog.naver.com/freetimeinvestor" target="_blank" rel="noopener" class="btn btn-outline">네이버 블로그</a>
-        <a href="https://www.youtube.com/channel/UCZsbu7pT5halwCpqhXPG2gg" target="_blank" rel="noopener" class="btn btn-outline">유튜브 채널</a>
+        <a href="https://www.youtube.com/channel/UCZsbu7pT5halwCpqhXPG2gg" target="_blank" rel="noopener" class="btn btn-outline">유튜브</a>
         <a href="https://www.instagram.com/freetime_investor" target="_blank" rel="noopener" class="btn btn-outline">인스타그램</a>
       </div>
     </div>
@@ -431,14 +471,34 @@
             <li><strong>저자:</strong> 『8년차 김대위는 어떻게 집 3채를 샀을까?』 등 부동산·재테크 도서 4권 집필</li>
             <li><strong>클래스101 크리에이터:</strong> 「군인을 위한 내 집 마련 실전 가이드」 런칭</li>
             <li><strong>교육 및 멘토링:</strong> 리치군인 클래스 멘토, M-KISS & 국방전직교육원 사이버아카데미 자문위원</li>
-            <li><strong>공식 채널 및 도구 운영:</strong> 네이버 블로그, 유튜브, 인스타그램(@freetime_investor), 내 집 마련 계산기 운영</li>
+            <li><strong>공식 채널 및 도구 운영:</strong> 노션 프로필, 네이버 블로그, 유튜브, 인스타그램(@freetime_investor), 내 집 마련 계산기 운영</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="books" class="bg-gray">
+  <section id="results" class="bg-gray">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Proven Track Record</div>
+        <h2 class="section-title">스터디 후 내 집 마련 성공 사례 (17명)</h2>
+        <p class="section-desc">현역 군인과 군인 가족들이 스터디와 실전 가이드를 통해 직접 일궈낸 내 집 마련 성과입니다.</p>
+      </div>
+
+      <div class="results-box">
+        <div class="results-banner">
+          <div class="results-stat"><span>17명</span> 스터디 참여 후 내 집 마련 달성</div>
+          <a href="https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb" target="_blank" rel="noopener" class="book-link">노션 프로필에서 상세 기록 보기 →</a>
+        </div>
+        <div class="results-img-wrap">
+          <img src="results.jpg" alt="스터디 후 내 집 마련에 성공한 17명 성과 이미지" onerror="this.parentElement.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
     <div class="container">
       <div class="section-header">
         <div class="section-tag">Publications</div>
@@ -514,12 +574,12 @@
     </div>
   </section>
 
-  <section id="channels">
+  <section id="channels" class="bg-gray">
     <div class="container">
       <div class="section-header">
         <div class="section-tag">Channels, Tools & Courses</div>
-        <h2 class="section-title">계산기 · 블로그 · 유튜브 · 인스타그램 · 강의</h2>
-        <p class="section-desc">실전 계산 도구와 칼럼, 영상, 카드뉴스, 커리큘럼을 한곳에서 확인하세요.</p>
+        <h2 class="section-title">계산기 · 노션 · 블로그 · 유튜브 · 인스타그램 · 강의</h2>
+        <p class="section-desc">실전 계산 도구와 성과 아카이브, 칼럼, 영상, 카드뉴스, 커리큘럼을 한곳에서 확인하세요.</p>
       </div>
 
       <div class="channel-grid">
@@ -527,6 +587,12 @@
           <h3>LTV·DSR 대출 및 내 집 마련 계산기</h3>
           <p>내 예산과 대출 한도, 아파트 매수 가능 범위를 모바일에서도 빠르게 점검할 수 있는 웹 계산기입니다.</p>
           <a href="https://freetimeinvestor.github.io/ltv-dsr/" target="_blank" rel="noopener" class="book-link">계산기 열기 →</a>
+        </div>
+
+        <div class="channel-card">
+          <h3>노션 프로필 & 스터디 아카이브</h3>
+          <p>주요 이력과 스터디 후기, 내 집 마련 성과 기록 및 자료를 한눈에 볼 수 있는 공식 노션 페이지입니다.</p>
+          <a href="https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb" target="_blank" rel="noopener" class="book-link">노션 프로필 열기 →</a>
         </div>
 
         <div class="channel-card">
@@ -556,7 +622,7 @@
     </div>
   </section>
 
-  <section id="faq" class="bg-gray">
+  <section id="faq">
     <div class="container">
       <div class="section-header">
         <div class="section-tag">Knowledge Hub</div>
@@ -599,6 +665,7 @@
       </div>
       <div class="footer-links">
         <a href="https://freetimeinvestor.github.io/ltv-dsr/" target="_blank" rel="noopener">계산기</a>
+        <a href="https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb" target="_blank" rel="noopener">노션</a>
         <a href="https://blog.naver.com/freetimeinvestor" target="_blank" rel="noopener">네이버 블로그</a>
         <a href="https://www.youtube.com/channel/UCZsbu7pT5halwCpqhXPG2gg" target="_blank" rel="noopener">유튜브</a>
         <a href="https://www.instagram.com/freetime_investor" target="_blank" rel="noopener">인스타그램</a>
