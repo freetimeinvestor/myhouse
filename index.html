@@ -9,7 +9,7 @@
   <!-- 기본 SEO & AI 검색 메타 태그 -->
   <title>자유시간 투자자 (김지석) | 모든 군인의 내 집 마련</title>
   <meta name="description" content="모든 군인의 내 집 마련을 돕는 부동산 크리에이터이자 저자 김지석(자유시간 투자자)의 공식 홈페이지입니다. 스터디 후 내 집 마련에 성공한 17명 성과, 군인 내 집 마련 실전 가이드, LTV·DSR 계산기, 저서 4권 및 강의를 확인하세요.">
-  <meta name="keywords" content="자유시간 투자자, freetime_investor, 김지석, 현역 육군 대위, 군인 내 집 마련, 직업군인 부동산, 군인 재테크, 내 집 마련 17명 성과, LTV DSR 계산기, 8년차 김대위는 어떻게 집 3채를 샀을까, 군인의 첫 내 집 어디에 살까, 군인을 위한 일과 후 수업, 현역 군인들이 직접 들려주는 재테크 이야기">
+  <meta name="keywords" content="자유시간 투자자, freetime_investor, 김지석, 현역 육군 대위, 군인 내 집 마련, 직업군인 부동산, 군인 재테크, 내 집 마련 17명 성과, 국방 통계 연보 자가 비율, LTV DSR 계산기, 8년차 김대위는 어떻게 집 3채를 샀을까, 군인의 첫 내 집 어디에 살까, 군인을 위한 일과 후 수업, 현역 군인들이 직접 들려주는 재테크 이야기">
   <meta name="author" content="김지석 (자유시간 투자자)">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 
@@ -189,7 +189,7 @@
     .hero p {
       font-size: 1.1rem;
       color: #CBD5E1;
-      max-width: 680px;
+      max-width: 720px;
       margin: 0 auto 32px;
     }
     .hero-cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
@@ -205,8 +205,6 @@
     .btn-primary:hover { background: #D9AE36; }
     .btn-outline { border: 1px solid rgba(255,255,255,0.4); color: var(--white); }
     .btn-outline:hover { background: rgba(255,255,255,0.1); }
-    .btn-navy { background: var(--primary); color: var(--white); padding: 13px 26px; }
-    .btn-navy:hover { background: #132744; }
 
     section { padding: 72px 0; }
     section.bg-gray { background-color: var(--bg-light); }
@@ -262,7 +260,7 @@
       background: var(--white);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 28px;
+      padding: 32px;
     }
     .results-banner {
       display: flex;
@@ -270,19 +268,47 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 16px;
-      margin-bottom: 20px;
-      padding-bottom: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
     }
     .results-stat {
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--primary);
     }
     .results-stat span {
       color: var(--accent);
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       margin-right: 4px;
+    }
+    .results-story {
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .results-story h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.4;
+    }
+    .results-story p {
+      color: var(--text-dark);
+      font-size: 0.98rem;
+      line-height: 1.8;
+    }
+    .results-highlight {
+      background: var(--bg-light);
+      border-left: 4px solid var(--accent);
+      padding: 18px 22px;
+      border-radius: 0 8px 8px 0;
+      color: var(--primary);
+      font-weight: 600;
+      line-height: 1.75;
     }
     .results-img-wrap {
       width: 100%;
@@ -299,8 +325,8 @@
       margin: 0 auto;
     }
     .results-footer-cta {
-      margin-top: 24px;
-      padding-top: 20px;
+      margin-top: 28px;
+      padding-top: 22px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -311,7 +337,7 @@
     .results-cta-copy strong {
       display: block;
       color: var(--primary);
-      font-size: 1.05rem;
+      font-size: 1.08rem;
     }
     .results-cta-copy span {
       color: var(--text-muted);
@@ -425,6 +451,7 @@
 
     @media (max-width: 768px) {
       .hero h1 { font-size: 1.9rem; }
+      .results-box { padding: 22px 18px; }
       .books-grid, .channel-grid { grid-template-columns: 1fr; }
       nav ul { display: none; }
     }
@@ -452,8 +479,8 @@
       <div class="hero-badge">작가 · 부동산 크리에이터 · 현역 육군 대위</div>
       <h1>“모든 군인의 내 집 마련”</h1>
       <p>
-        관사 생활과 잦은 근무지 이동이라는 특수한 환경 속에서도 흔들리지 않는 주거 안정과 자산 형성을 돕습니다. 
-        현역 군인의 시각에서 검증한 실전 내 집 마련 로드맵을 전합니다.
+        복무 기간 내내 관사에 머물다 정작 내 집 한 채 없이 전역을 맞이하는 군인들의 현실을 바꾸고 싶었습니다.
+        군인의 강점을 살려 누구나 현실적으로 내 집을 마련할 수 있는 기준을 전합니다.
       </p>
       <div class="hero-cta">
         <a href="#results" class="btn btn-primary">내 집 마련 17명 성과</a>
@@ -512,9 +539,42 @@
           <div class="results-stat"><span>17명</span> 스터디 참여 후 내 집 마련 달성</div>
           <a href="https://app.notion.com/p/27ac748559fc8022b687e5683fa494bb" target="_blank" rel="noopener" class="book-link">노션 프로필에서 상세 기록 보기 →</a>
         </div>
+
         <div class="results-img-wrap">
           <img src="results.jpg" alt="스터디 후 내 집 마련에 성공한 17명 성과 이미지" onerror="this.parentElement.style.display='none'">
         </div>
+
+        <div class="results-story">
+          <h3>내 집 마련의 본질은 ‘수익률’이 아니라 ‘마음의 안정’이었습니다</h3>
+          <p>
+            처음에는 내 집 마련의 성과가 무엇보다 자산의 증식에 있다고 생각했습니다.
+            가격이 오르고, 자산이 늘어나며 경제적으로 더 나은 위치에 올라가는 것. 그것이 가장 큰 의미라고 생각했습니다.
+            하지만 직접 세 채의 집을 사고, 200여 명의 군인과 군인 가족분들과 함께 공부하며, 실제로 내 집 마련까지 성공한 분들의 이야기를 들어보니 전혀 다른 결론에 도달하게 되었습니다.
+          </p>
+          <p>
+            모두가 한입으로 말했습니다.
+            가장 큰 변화는 ‘돈’이 아니라 ‘마음’이었습니다. 언제든 내가 돌아갈 수 있는 공간, 누군가의 결정에 따라 흔들리지 않는 거주지, 그리고 “내가 여기서 살아도 된다”라는 확신.
+            그것이 주는 심리적 안정감은 생각했던 것보다 훨씬 컸습니다. 이 감정은 단순한 만족감이 아니라 인간의 본능과도 연결되어 있습니다.
+          </p>
+          <p>
+            인류는 오랜 시간 동안 끊임없이 이동하며 살아왔습니다. 언제 쫓겨날지 모르고, 어디에 정착할 수 있을지 불확실한 환경 속에서 생존해 왔습니다.
+            그러다 1만 2천 년 전 농업이 시작되며 비로소 인간은 한곳에 머물기 시작했고 그때 ‘땅’과 ‘거주’라는 개념이 만들어졌습니다.
+            그 순간부터 안정적인 거주지는 생존 그 자체와 연결된 요소가 되었습니다. 오늘날 우리는 더 이상 생존을 걱정하지 않는 시대에 살고 있지만 그때 형성된 감각은 여전히 우리 안에 남아있습니다.
+          </p>
+          <p>
+            우리는 무의식적으로 ‘내가 통제할 수 있는 공간’을 원합니다. 내 집 마련은 단순히 부동산을 소유하는 행위가 아니라 불확실한 환경 속에서 나의 삶을 스스로 통제할 수 있게 되는 순간입니다.
+            집을 가진 사람들은 가격이 오르지 않아도 만족감을 느끼고, 시장 상황과 관계없이 안정감을 유지합니다. 결국 내 집 마련의 본질은 수익률이 아니라 “나는 어디에서도 흔들리지 않는 기반을 가졌다.”라는 감각입니다.
+            그 감각이야말로 숫자로는 환산할 수 없는 가장 큰 가치일지도 모릅니다.
+          </p>
+          <div class="results-highlight">
+            저는 ‘모든 군인은 내 집 마련’을 꿈꿉니다. 한 군인의 내 집 마련은 단순한 자산의 취득으로 끝나지 않습니다.
+            개인의 안정은 가정의 안정으로 이어지고, 가정의 안정은 군인이 자신의 임무에 집중할 수 있는 기반이 됩니다.
+            그리고 이런 군인들이 많아질수록 우리 군은 더 강해질 것입니다. 결국 한 채의 집은 단순한 개인의 문제가 아닙니다.
+            조직과 국가의 안정으로 이어지는 문제입니다. 2025년 국방 통계 연보에 따르면 자가를 소유한 군인의 비율은 44%에 불과합니다.
+            이 숫자는 우리가 아직 더 고민해야 할 이유이기도 합니다.
+          </div>
+        </div>
+
         <div class="results-footer-cta">
           <div class="results-cta-copy">
             <strong>다음 내 집 마련 주인공은 당신입니다</strong>
