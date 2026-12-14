@@ -212,14 +212,31 @@
     .section-title { font-size: 1.85rem; font-weight: 800; color: var(--primary); margin-top: 4px; }
     .section-desc { color: var(--text-muted); margin-top: 8px; }
 
+    /* About Box + Profile Image */
     .about-box {
       background: var(--white);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 32px;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
+      grid-template-columns: 240px 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .profile-photo-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #E2E8F0;
+      border: 1px solid var(--border);
+    }
+    .profile-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
     }
     .about-box h3 { font-size: 1.25rem; color: var(--primary); margin-bottom: 12px; }
     .career-list { list-style: none; }
@@ -237,6 +254,7 @@
       left: 0;
     }
 
+    /* Books Grid + Cover Image */
     .books-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -250,6 +268,28 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+    .book-cover-box {
+      width: 100%;
+      height: 220px;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .book-cover-box img {
+      max-height: 100%;
+      max-width: 100%;
+      width: auto;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
     }
     .book-type {
       display: inline-block;
@@ -314,9 +354,14 @@
     .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
     .footer-links a:hover { color: var(--white); }
 
+    @media (max-width: 900px) {
+      .about-box { grid-template-columns: 1fr; }
+      .profile-photo-wrap { max-width: 240px; }
+    }
+
     @media (max-width: 768px) {
       .hero h1 { font-size: 1.9rem; }
-      .about-box, .books-grid, .channel-grid { grid-template-columns: 1fr; }
+      .books-grid, .channel-grid { grid-template-columns: 1fr; }
       nav ul { display: none; }
     }
   </style>
@@ -363,6 +408,9 @@
         <p class="section-desc">군인의 복무 환경에 최적화된 현실적이고 체계적인 내 집 마련 기준을 제시합니다.</p>
       </div>
       <div class="about-box">
+        <div class="profile-photo-wrap">
+          <img src="images/profile.jpg" alt="자유시간 투자자 김지석 프로필 사진" onerror="this.parentElement.style.display='none'">
+        </div>
         <div>
           <h3>왜 '군인의 내 집 마련'인가?</h3>
           <p style="color: var(--text-muted); font-size: 0.96rem;">
@@ -395,6 +443,9 @@
       <div class="books-grid">
         <article class="book-card">
           <div>
+            <div class="book-cover-box">
+              <img src="images/book1.jpg" alt="8년차 김대위는 어떻게 집 3채를 샀을까? 책 표지" onerror="this.parentElement.style.display='none'">
+            </div>
             <span class="book-type">단독 저서</span>
             <h3>8년차 김대위는 어떻게 집 3채를 샀을까?</h3>
             <div class="book-meta">김지석 저 | 어깨 위 망원경 | 2025.07.01 | ISBN 9791193200070</div>
@@ -408,6 +459,9 @@
 
         <article class="book-card">
           <div>
+            <div class="book-cover-box">
+              <img src="images/book2.jpg" alt="군인의 첫 내 집, 어디에 살까? (경기인천편) 책 표지" onerror="this.parentElement.style.display='none'">
+            </div>
             <span class="book-type">단독 저서</span>
             <h3>군인의 첫 내 집, 어디에 살까? (경기인천편)</h3>
             <div class="book-meta">김지석 저 | 리치군인 클래스 | ISBN 9791124130315</div>
@@ -421,6 +475,9 @@
 
         <article class="book-card">
           <div>
+            <div class="book-cover-box">
+              <img src="images/book3.jpg" alt="군인을 위한 일과 후 수업 책 표지" onerror="this.parentElement.style.display='none'">
+            </div>
             <span class="book-type">공저</span>
             <h3>군인을 위한 일과 후 수업</h3>
             <div class="book-meta">리치군인 클래스 멘토진 공저 | 총 500페이지 | ISBN 9791124130094</div>
@@ -434,6 +491,9 @@
 
         <article class="book-card">
           <div>
+            <div class="book-cover-box">
+              <img src="images/book4.jpg" alt="현역 군인들이 직접 들려주는 재테크 이야기 책 표지" onerror="this.parentElement.style.display='none'">
+            </div>
             <span class="book-type">공저</span>
             <h3>현역 군인들이 직접 들려주는 재테크 이야기</h3>
             <div class="book-meta">현역 군인 6인 공저 | 6장 집필 참여 | ISBN 9791124130629</div>
