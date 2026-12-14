@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freetimeinvestor.github.io/myhouse/sitemap.xml
